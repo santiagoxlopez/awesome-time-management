@@ -36,6 +36,8 @@ Here's a selection of top [time tracking tools](https://productivity.directory/c
 
 10. **[TimeCamp](https://www.timecamp.com/)** - One of the few tools that offer automatic time tracking based on keywords, which helps in switching between tasks effortlessly.
 
+11. **[Timesheet: Work Hours](https://play.google.com/store/apps/details?id=com.play3rs.timesheet)** - Android time card app for hourly workers and freelancers: one-tap clock in and out, unpaid breaks, night shifts, several jobs with their own rates, custom overtime rules and a weekly timesheet exported as CSV or PDF. Works offline, no account.
+
 ---
 
 ## Productivity Blogs
